@@ -20,7 +20,7 @@
 <text x="342" y="184" fill="#3563e9" font-size="15" font-weight="700" text-anchor="end">1</text>
 <line x1="18" x2="342" y1="196" y2="196" stroke="#f0f1f3"/>
 <text x="18" y="218" fill="#1f2937" font-size="14">2-year mean citedness</text>
-<text x="342" y="218" fill="#3563e9" font-size="15" font-weight="700" text-anchor="end">0.55</text>
+<text x="342" y="218" fill="#3563e9" font-size="15" font-weight="700" text-anchor="end">0.48</text>
 <text x="18" y="246" fill="#6b7280" font-size="12">Citations per year</text>
 <rect x="18.0" y="332" width="75.0" height="10" rx="3" fill="#3563e9"/>
 <text x="55.5" y="328" fill="#374151" font-size="11" font-weight="700" text-anchor="middle">3</text>
@@ -38,7 +38,7 @@
 <text x="180.0" y="392" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">View OpenAlex Profile</text>
 <rect x="0" y="422" width="360" height="30" fill="#f8fafc"/>
 <text x="18" y="441" fill="#9ca3af" font-size="11">Source: OpenAlex</text>
-<text x="342" y="441" fill="#9ca3af" font-size="11" text-anchor="end">Updated 31 Dec 2026</text>
+<text x="342" y="441" fill="#9ca3af" font-size="11" text-anchor="end">Updated 01 Jan 2027</text>
 </g>
 <rect x="0.5" y="0.5" width="359" height="451" rx="12" fill="none" stroke="#e5e7eb"/>
 </svg>
